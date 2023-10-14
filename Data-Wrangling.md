@@ -1,9 +1,10 @@
-# Drop a column
-## Python
+# Dataframes
+## Drop a column
+### Python
 ```python
 df = df.drop("col1", axis = 1)
 ```
-## R
+### R
 ```R
 df = df |> select(-col1)
 df$col1 <- NA
@@ -12,4 +13,12 @@ df$col1 <- NA
 ```python
 # choose 100th to -100th row
 df = df.iloc[100:-100]
+```
+# Strings / Regex
+## Searching a String using Regex
+### Python
+```python
+string1 = "Hello please find me a number with 0123456789 ten elements
+pattern = r'\b\d{10}\b'
+match= re.search(pattern, string_to_search)
 ```
