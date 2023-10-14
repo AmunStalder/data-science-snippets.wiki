@@ -1,6 +1,7 @@
 # Dataframes
 ## Filter rows
-### Python ```python
+### Python
+```python
 sub_df= df[df['col1'].str.contains('search_string', case=False)]
 ```
 ## Drop a column
