@@ -19,6 +19,15 @@ df$col1 <- NA
 # choose 100th to -100th row
 df = df.iloc[100:-100]
 ```
+## Get unique values
+### Python
+```python
+uniques_col1 = df['col1'].unique()
+```
+### SQL
+```sql
+select distinct col1 from df
+```
 # Strings / Regex
 ## Searching a String using Regex
 ### Python
