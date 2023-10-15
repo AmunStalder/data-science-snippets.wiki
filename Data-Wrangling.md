@@ -1,8 +1,13 @@
 # Dataframes
-## Filter rows
+## Filter rows by substring
 ### Python
 ```python
 sub_df= df[df['col1'].str.contains('search_string', case=False)]
+```
+### R
+```r
+sub_df <- df %>%
+  filter(str_detect(col1, "search_string", ignore_case = TRUE))
 ```
 ## Drop a column
 ### Python
@@ -10,7 +15,7 @@ sub_df= df[df['col1'].str.contains('search_string', case=False)]
 df = df.drop("col1", axis = 1)
 ```
 ### R
-```R
+```r
 df = df |> select(-col1)
 df$col1 <- NA
 ```
