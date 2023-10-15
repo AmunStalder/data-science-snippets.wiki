@@ -20,6 +20,7 @@ df = df |> select(-col1)
 df$col1 <- NA
 ```
 ## Choose rows
+### Python
 ```python
 # choose 100th to -100th row
 df = df.iloc[100:-100]
