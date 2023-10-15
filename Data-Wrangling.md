@@ -36,3 +36,18 @@ string1 = "Hello please find me a number with 0123456789 ten elements
 pattern = r'\b\d{10}\b'
 match= re.search(pattern, string_to_search)
 ```
+## Open dataframe in Excel
+### Python
+```python
+excel_file = 'data.xlsx'
+df.to_excel(excel_file, index=False)
+os.system(f'start excel {excel_file}')
+
+# Delete the temporary Excel file after use
+# os.remove(excel_file)
+```
+### R
+```r
+library(DescTools)
+XLView(df)
+```
