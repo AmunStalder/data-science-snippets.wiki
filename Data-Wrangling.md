@@ -24,6 +24,11 @@ df$col1 <- NA
 # choose 100th to -100th row
 df = df.iloc[100:-100]
 ```
+### R
+```r
+df <- df %>%
+  slice(101:(n() - 100))
+```
 ## Get unique values
 ### Python
 ```python
