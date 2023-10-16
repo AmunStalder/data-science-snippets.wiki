@@ -44,6 +44,7 @@ select distinct col1 from df
 ```python
 amount = df['col1'].nunique()
 ```
+### SQL
 ```sql
 SELECT COUNT(DISTINCT col1) AS amount FROM df
 ```
