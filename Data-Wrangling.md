@@ -62,3 +62,9 @@ os.system(f'start excel {excel_file}')
 library(DescTools)
 XLView(df)
 ```
+# Dates
+## Add timedelta
+### Python
+```python
+new_date = old_date + pd.Timedelta(hours=3)
+```
