@@ -46,6 +46,7 @@ select distinct col1 from df
 string1 = "Hello please find me a number with 0123456789 ten elements
 pattern = r'\b\d{10}\b'
 match= re.search(pattern, string_to_search)
+match = match.group()
 ```
 ## Open dataframe in Excel
 ### Python
