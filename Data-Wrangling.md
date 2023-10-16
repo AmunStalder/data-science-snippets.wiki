@@ -19,10 +19,10 @@ df = df.drop("col1", axis = 1)
 df = df |> select(-col1)
 df$col1 <- NA
 ```
-## Choose rows
+## Choose rows by index
 ### Python
 ```python
-# choose 100th to -100th row
+# Choose 100th to -100th row
 df = df.iloc[100:-100]
 ```
 ### R
@@ -38,6 +38,14 @@ uniques_col1 = df['col1'].unique()
 ### SQL
 ```sql
 select distinct col1 from df
+```
+## Count unique values
+### Python
+```python
+amount = df['col1'].nunique()
+```
+```sql
+SELECT COUNT(DISTINCT col1) AS amount FROM df
 ```
 # Strings / Regex
 ## Searching a String using Regex
