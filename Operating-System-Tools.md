@@ -21,3 +21,31 @@ dir.create("foldername")
 unlink("foldername", recursive = TRUE)
 file.remove("filename")
 ```
+## Writing a clickable Execution file
+### Windows
+```powershell
+@echo off
+
+REM Set the path to your virtual environment (modify this)
+set venv_path=venv
+
+REM Activate the virtual environment
+call %venv_path%\Scripts\activate
+
+cd 02_script
+
+REM Run the Python script
+python yout_script.py
+
+REM Deactivate the virtual environment (optional)
+call %venv_path%\Scripts\deactivate
+```
+### Bash
+```bash
+#!/bin/bash
+
+script_dir=$(dirname "$0")
+cd "$script_dir"
+cd 02_script
+python your_script.py
+```
