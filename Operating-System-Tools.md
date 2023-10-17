@@ -1,5 +1,5 @@
 # Navigating the OS
-## Changing directory, Making directory, deleting directories and Files
+## Changing directory, making directory, deleting directories and files
 ### Bash
 ```bash
 cd path
@@ -21,7 +21,7 @@ dir.create("foldername")
 unlink("foldername", recursive = TRUE)
 file.remove("filename")
 ```
-## Writing a clickable Execution file
+## Writing a clickable execution file
 ### Windows
 ```powershell
 @echo off
