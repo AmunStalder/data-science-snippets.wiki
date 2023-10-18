@@ -9,6 +9,26 @@ sub_df= df[df['col1'].str.contains('search_string', case=False)]
 sub_df <- df %>%
   filter(str_detect(col1, "search_string", ignore_case = TRUE))
 ```
+### SQL
+```swl
+SELECT * from df WHERE lower(col1) like lower(%Search_string%)
+```
+## Sort df by column
+### Python
+```python
+sorted_df = df.sort_values(by='col1', ascending=True)
+```
+### R
+```r
+sub_df <- df %>%
+sorted_df <- df %>%
+  arrange(col1)
+```
+### SQL
+```swl
+SELECT * FROM df
+ORDER BY col1 ASC;
+```
 ## Drop a column
 ### Python
 ```python
