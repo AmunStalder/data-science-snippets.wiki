@@ -33,7 +33,7 @@ df <- df %>%
 ## Get unique values
 ### Python
 ```python
-uniques_col1 = df['col1'].unique()
+uniques_col1 = df['col1'].drop_duplicates()
 ```
 ### SQL
 ```sql
@@ -47,6 +47,15 @@ amount = df['col1'].nunique()
 ### SQL
 ```sql
 SELECT COUNT(DISTINCT col1) AS amount FROM df
+```
+## Get distinct values of col2 after filtering out in col1
+### Python
+```python
+data = df.loc[~df['col1'].str.contains('search_string', case=False, regex=True), 'col2'].drop_duplicates()
+```
+### SQL
+```sql
+SELECT DISTINCT col2 FROM df WHERE lower(col2) IS NOT LIKE '%search_string%
 ```
 # Strings / Regex
 ## Searching a String using Regex
