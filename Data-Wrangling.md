@@ -53,6 +53,10 @@ SELECT COUNT(DISTINCT col1) AS amount FROM df
 ```python
 data = df.loc[~df['col1'].str.contains('search_string', case=False, regex=True), 'col2'].drop_duplicates()
 ```
+### R
+```r
+to be completed
+```
 ### SQL
 ```sql
 SELECT DISTINCT col2 FROM df WHERE lower(col2) IS NOT LIKE '%search_string%
