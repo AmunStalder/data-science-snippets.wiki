@@ -111,3 +111,23 @@ XLView(df)
 ```python
 new_date = old_date + pd.Timedelta(hours=3)
 ```
+# Lists
+## List comprehension
+Pro: Provides a concise and readable way to create lists from existing iterables. List comprehensions are typically more efficient, as they are implemented in C under the hood and avoid the overhead of function calls
+
+Con: It may become less readable and harder to understand for complex operations or when used excessively in a single line of code.
+### Python
+```python
+class Solution:
+    def maximumWealth(self, accounts: List[List[int]]) -> int:
+        sumlist = [sum(element) for element in accounts]
+        return max(sumlist)
+
+#Equivalent to:
+class Solution:
+    def maximumWealth(self, accounts: List[List[int]]) -> int:
+        sumlist = []
+        for element in accounts:
+            sumList.append(sum(element))
+        return max(sumlist)
+```
